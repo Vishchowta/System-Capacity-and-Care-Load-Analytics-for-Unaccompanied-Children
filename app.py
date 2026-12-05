@@ -1,7 +1,4 @@
-"""
-UAC System Capacity & Care Load Analytics — Streamlit Dashboard
-Place data.csv in the same folder, then:  streamlit run app.py
-"""
+
 import numpy as np
 import pandas as pd
 import streamlit as st
